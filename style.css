@@ -1,0 +1,60 @@
+body{
+    text-align:center;
+    font-family:sans-serif;
+}
+
+#board{
+    width:480px;
+    height:480px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(8,1fr);
+    grid-template-rows:repeat(8,1fr);
+
+    border:3px solid black;
+}
+
+.cell{
+    background:green;
+    border:1px solid black;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+}
+
+.stone{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+}
+
+.black{
+    background:black;
+}
+
+.white{
+    background:white;
+}
+.hint{
+    position: relative;
+}
+
+.hint::after{
+    content: "";
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(255,255,0,0.7);
+
+    position: absolute;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    font-size:18px;
+}

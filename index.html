@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>オセロ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>オセロ</h1>
+  <p id="turn">黒のターン</p>
+  <p id="score">黒:2 白:2</p>
+
+  <input id="roomId" placeholder="部屋ID">
+  <button id="createRoom">部屋作成（ホスト＝黒）</button>
+  <button id="joinRoom">参加（ゲスト＝白）</button>
+  <button id="replayBtn" style="display:none;">もう一回遊ぶ</button>
+
+  <div id="board"></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
